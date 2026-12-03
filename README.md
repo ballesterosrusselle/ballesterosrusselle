@@ -26,4 +26,4 @@ n8n · Make.com · Monday.com · Claude · OpenAI API · BigQuery · Google Shee
 
 #### Get in touch
 
-🌐 [selballesteros.com](https://selballesteros.com) · ✉️ russelleballesteros@gmail.com
+🌐 [selballesteros.com](https://selballesteros.com) · 💼 [LinkedIn](https://www.linkedin.com/in/selballesteros/) · ✉️ russelleballesteros@gmail.com
